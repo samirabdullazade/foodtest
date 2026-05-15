@@ -1,0 +1,10 @@
+2026-05-15 03:53:47,175 [INFO] httpx: HTTP Request: POST http://testserver/analyze "HTTP/1.1 400 Bad Request"
+2026-05-15 03:53:47,208 [INFO] httpx: HTTP Request: POST http://testserver/analyze "HTTP/1.1 400 Bad Request"
+2026-05-15 03:53:47,230 [INFO] src.storage.repository: [CACHE_SET] Məlumat keşə qeyd olundu: 'test_apple'
+2026-05-15 03:53:47,232 [INFO] src.storage.repository: [CACHE_HIT] Keş tapıldı: 'test_apple'
+2026-05-15 03:53:47,254 [INFO] src.storage.repository: [DB_SAVE] Analiz tarixçəyə yazıldı: data/test.png. Müddət: 0.0043 san.
+2026-05-15 03:57:42,336 [INFO] httpx: HTTP Request: POST http://testserver/analyze "HTTP/1.1 400 Bad Request"
+2026-05-15 03:57:42,393 [INFO] httpx: HTTP Request: POST http://testserver/analyze "HTTP/1.1 400 Bad Request"
+2026-05-15 03:57:42,428 [INFO] src.storage.repository: [CACHE_SET] Məlumat keşə qeyd olundu: 'test_apple'
+2026-05-15 03:57:42,430 [INFO] src.storage.repository: [CACHE_HIT] Keş tapıldı: 'test_apple'
+2026-05-15 03:57:42,447 [INFO] src.storage.repository: [DB_SAVE] Analiz tarixçəyə yazıldı: data/test.png. Müddət: 0.0016 san.
